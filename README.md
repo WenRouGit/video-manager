@@ -1,4 +1,4 @@
-# 视频管家（Video Manager）
+# 视频管家（Video Manager）AI制作WorkBuddy
 
 一个**免安装、双击即用**的本地视频管理单文件网页。不需要 Python、不需要 ffmpeg、不需要 `npm install`，把视频文件夹拖进浏览器即可按名称分类、生成预览图、在线播放，或唤起本机视频软件。
 
